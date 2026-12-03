@@ -66,7 +66,7 @@ import {GetFlowers, PostFlowers, DeleteFlowers} from './Flowers.js'
 <template>
     <h2>Nyitva termők: {{ CalculateAngiospermCount }}</h2>
     <h2>Össze virág: {{ AllFlowersCount }}</h2>
-    <table>
+    <table class="">
         <thead>
             <tr>
                 <th>Name</th>
