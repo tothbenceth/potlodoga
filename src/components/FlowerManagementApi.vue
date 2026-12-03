@@ -54,6 +54,9 @@ import {GetFlowers, PostFlowers, DeleteFlowers} from './Flowers.js'
                     }
                 }
                 return CountAngio;
+            },
+            AllFlowersCount(){
+                return this.flowers.length;
             }
         }
     }
