@@ -5,7 +5,7 @@ async function GetFlowers() {
     return response.json()
 }
 
-async function PostFlowers(name, color, image, isAngiosperm) {
+async function PostFlowers({name, color, image, isAngiosperm}) {
     const response = await fetch(API_PREFIX, {
         method: "POST",
         headers: {"Content-Type": "application/json"},

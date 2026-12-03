@@ -38,7 +38,7 @@ import {GetFlowers, PostFlowers, DeleteFlowers} from './Flowers.js'
                     return;
                 }
                 await PostFlowers(this.newFlower);
-                await this.LoadFlowers
+                await this.LoadFlowers();
             },
             async Delete(id){
                 await DeleteFlowers(id);
@@ -64,6 +64,8 @@ import {GetFlowers, PostFlowers, DeleteFlowers} from './Flowers.js'
 </script>
 
 <template>
+    <h2>Nyitva termők: {{ CalculateAngiospermCount }}</h2>
+    <h2>Össze virág: {{ AllFlowersCount }}</h2>
     <table>
         <thead>
             <tr>
