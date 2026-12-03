@@ -84,7 +84,8 @@ import {GetFlowers, PostFlowers, DeleteFlowers} from './Flowers.js'
         </tbody>
     </table>
 
-    <form>
+    <form @submit.prevent="CreateFlowers">
+        <h2>Add New Flower</h2>
        <label for="name">Name:</label>
        <input type="text" name="name" v-model="newFlower.name" required> 
 
@@ -96,5 +97,7 @@ import {GetFlowers, PostFlowers, DeleteFlowers} from './Flowers.js'
 
         <label for="isAngiosperm">Is Angiosperm:</label>
         <input type="checkbox" name="isAngiosperm" v-model="newFlower.isAngiosperm" required> 
+
+        <button type="submit">Add Flower</button>
     </form>
 </template>
